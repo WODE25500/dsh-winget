@@ -1,0 +1,11 @@
+# dsh-winget bundle patch layer.
+# Add `dsh-winget` to a profile's bundles, or use a local overlay:
+#   pnpm dsh web --patch ./dsh-winget/cordis.patch.yml
+
+- insert:
+    - id: winget
+      name: './src/index.js'
+      # config:
+      #   wingetPath: winget
+      #   alwaysAcceptAgreements: true
+      #   timeoutMs: 600000
